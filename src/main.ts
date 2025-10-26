@@ -1,0 +1,12 @@
+import "./style.css";
+import "./task-1";
+import "./task-7";
+import "./task-9";
+import "./task-10";
+import "./task-11";
+import "./task-14";
+import "./task-17";
+import "./task-18";
+import "./task-19";
+import "./task-20";
+import "./partial";
